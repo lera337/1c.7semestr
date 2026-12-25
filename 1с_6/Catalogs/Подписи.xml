@@ -1,0 +1,34 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:pal="http://v8.1c.ru/8.1/data/ui/colors/palette" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.21">
+	<Catalog uuid="ccd5586c-0f7c-4e0d-b5de-a006cee3d7ee">
+		<InternalInfo>
+			<xr:GeneratedType name="CatalogObject.Подписи" category="Object">
+				<xr:TypeId>df67e0a3-296c-4449-912d-68c5151412cf</xr:TypeId>
+				<xr:ValueId>4b82531f-d18e-49e9-906f-b67652e6af05</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogRef.Подписи" category="Ref">
+				<xr:TypeId>28e5b134-0221-4798-97e4-b1073bced748</xr:TypeId>
+				<xr:ValueId>917ed977-a5fa-401d-8e8f-99e0785e61d0</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogSelection.Подписи" category="Selection">
+				<xr:TypeId>d702c85d-5d45-4ff3-96f3-abe987a9b8c0</xr:TypeId>
+				<xr:ValueId>e3b7a5c4-04bc-4d74-b8a5-22c6a4f8b552</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogList.Подписи" category="List">
+				<xr:TypeId>0afb132b-3427-411a-9e93-8aadf5bcb329</xr:TypeId>
+				<xr:ValueId>14a28b50-75f1-4a92-b171-edfbf9af4579</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogManager.Подписи" category="Manager">
+				<xr:TypeId>20fba9fc-7532-4cf0-aafb-22a4284719c2</xr:TypeId>
+				<xr:ValueId>fc653654-8a51-4af4-a7d7-d79cb219db45</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>Подписи</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>789e41a0-7388-441a-a0ed-de329b8862fe</ExtendedConfigurationObject>
+		</Properties>
+		<ChildObjects/>
+	</Catalog>
+</MetaDataObject>
